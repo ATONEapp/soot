@@ -29,4 +29,4 @@ The App is intended for commercial drivers and vehicle operators and is not dire
 We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date.
 
 ## 6. Contact Us
-If you have questions about this Privacy Policy, please contact us at: **[Your Support Email]**
+If you have questions about this Privacy Policy, please contact us at: neglect.20-babbler@icloud.com
