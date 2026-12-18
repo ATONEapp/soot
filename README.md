@@ -1,8 +1,4 @@
-Here is a ready-to-publish **Privacy Policy** you can host on a public webpage (such as GitHub Pages, Notion, or your own site) and link in App Store Connect. Replace `[Your Support Email]` with your contact email before publishing.
-
-***
-
-# Privacy Policy for Soot: Truck DPF Regen
+Privacy Policy for Soot: Truck DPF Regen
 
 **Effective Date:** December 16, 2026
 
